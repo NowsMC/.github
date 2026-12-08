@@ -17,6 +17,7 @@ Nothing about how Nows Loader works changes with this announcement. What changes
 
 * [**Nows Loader**](https://loader.nows.space/) - an experimental Minecraft Java mod loader. It provides a wrapper layer between mods and Minecraft, with version-specific adapters handling differences between Minecraft versions. It does not hide the Minecraft API, so mods can still use Minecraft classes, mixins, and version-specific code directly when needed.
 * [**Tube**](https://tube.nows.space/) - our Minecraft server launcher.
+* **https://hub.nows.space/**
 
 ## Domains
 
