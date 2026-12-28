@@ -1,21 +1,21 @@
 # Nows
 
-Nows is an independent software development team focused on creating software, tools, and libraries. Its work spans different areas of development, with an emphasis on building practical solutions, exploring new ideas, and developing technology through independent projects.
+Nows is an independent software development organization focused on creating and maintaining software, tools, and libraries. Its work spans multiple areas of development, bringing together different technologies and ideas through independent products and initiatives.
 
-Within the Minecraft ecosystem, the team operates under the name NowsMC, developing tools and platforms that support the community, creators, and developers. Each product maintains its own identity while remaining part of the broader Nows ecosystem.
+Within the Minecraft ecosystem, Nows operates under the name NowsMC, developing tools, platforms, and infrastructure for players, creators, and developers. Each product maintains its own identity and direction as part of the broader Nows ecosystem.
 
 ## Products
 
 - [**Nows Loader**](https://loader.nows.space/): An experimental Minecraft Java mod loader with a consistent wrapper API for building mods across game versions, while preserving direct access to Minecraft APIs.
 - [**Tube**](https://tube.nows.space/): A Minestom-based Minecraft server with its own survival gameplay, plugin API, and server management.
-- [**nows hub**](https://hub.nows.space/): A platform for discovering and sharing Minecraft mods and plugins, including independent creators and experimental projects.
+- [**nows hub**](https://hub.nows.space/): A platform for discovering and sharing Minecraft mods and plugins.
 
 **Libraries:** [Weave](https://github.com/NowsMC/Weave) · [SnowsUtil](https://github.com/NowsMC/SnowsUtil) · [minecraft-avatar-chibi](https://github.com/NowsMC/minecraft-avatar-chibi) · [Mocktale](https://github.com/NowsMC/Mocktale)
 
 **Links:** [Website](https://nows.space/) · [About](https://nows.space/about) · [GitHub](https://github.com/NowsMC)
 
-Founded and led by [**TamKungZ_**](https://dev.tamkungz.me/).
+Founded by [**TamKungZ_**](https://dev.tamkungz.me/).
 
 ---
 
-NowsMC is an independent team and is not affiliated with or endorsed by *Mojang* or *Microsoft*.
+NowsMC is an independent organization and is not affiliated with or endorsed by *Mojang* or *Microsoft*.
