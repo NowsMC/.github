@@ -1,39 +1,21 @@
-# Nows MC
+# Nows
 
-Nows MC is a team building tools for Minecraft Java, led by **TamKungZ_**.
+Nows is an independent software development team focused on creating software, tools, and libraries. Its work spans different areas of development, with an emphasis on building practical solutions, exploring new ideas, and developing technology through independent projects.
 
-## Announcement
+Within the Minecraft ecosystem, the team operates under the name NowsMC, developing tools and platforms that support the community, creators, and developers. Each product maintains its own identity while remaining part of the broader Nows ecosystem.
 
-Nows MC is now an independent team, separate from the Nows Loader product.
+## Products
 
-Until now, "Nows" referred to a single project, the Nows mod loader. As our work grew beyond the loader, keeping one name for both the team and the product became confusing. From now on:
+- [**Nows Loader**](https://loader.nows.space/): An experimental Minecraft Java mod loader with a consistent wrapper API for building mods across game versions, while preserving direct access to Minecraft APIs.
+- [**Tube**](https://tube.nows.space/): A Minestom-based Minecraft server with its own survival gameplay, plugin API, and server management.
+- [**nows hub**](https://hub.nows.space/): A platform for discovering and sharing Minecraft mods and plugins, including independent creators and experimental projects.
 
-* **Nows MC** is the team. It builds and maintains our projects and is where new ones will start.
-* **Nows Loader** is a product made by Nows MC. It keeps its own identity, repositories, and website.
+**Libraries:** [Weave](https://github.com/NowsMC/Weave) · [SnowsUtil](https://github.com/NowsMC/SnowsUtil) · [minecraft-avatar-chibi](https://github.com/NowsMC/minecraft-avatar-chibi) · [Mocktale](https://github.com/NowsMC/Mocktale)
 
-Nothing about how Nows Loader works changes with this announcement. What changes is the naming and the domains.
+**Links:** [Website](https://nows.space/) · [About](https://nows.space/about) · [GitHub](https://github.com/NowsMC)
 
-## Projects
-
-* [**Nows Loader**](https://loader.nows.space/) - an experimental Minecraft Java mod loader. It provides a wrapper layer between mods and Minecraft, with version-specific adapters handling differences between Minecraft versions. It does not hide the Minecraft API, so mods can still use Minecraft classes, mixins, and version-specific code directly when needed.
-* [**Tube**](https://tube.nows.space/) - our Minecraft server launcher.
-* **https://hub.nows.space/**
-
-## Domains
-
-| Domain | Purpose |
-| --- | --- |
-| `nows.space` | Nows MC, the team |
-| `loader.nows.space` | Nows Loader |
-| `tube.nows.space` | Tube |
-
-The Nows Loader site is moving from `nows.space` to `loader.nows.space`. Update any bookmarks or links you have.
-
-## Links
-
-* [Website](https://nows.space/)
-* [About Nows MC](https://nows.space/about)
+Founded and led by [**TamKungZ_**](https://dev.tamkungz.me/).
 
 ---
 
-Nows MC is an independent team and is not affiliated with or endorsed by Mojang or Microsoft.
+NowsMC is an independent team and is not affiliated with or endorsed by *Mojang* or *Microsoft*.
